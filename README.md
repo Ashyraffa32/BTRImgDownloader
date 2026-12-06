@@ -1,4 +1,4 @@
-# BTRImgDownloader 🎸
+# BTRImgDownloader 
 
 A simple, lightweight Windows GUI tool built with PowerShell to bulk-download *Bocchi the Rock!* images directly from Pinterest using `gallery-dl`.
 
@@ -7,6 +7,15 @@ A simple, lightweight Windows GUI tool built with PowerShell to bulk-download *B
 - **Beginner-Friendly GUI:** Clean and simple interface designed for anyone to use.
 - **Auto-Setup:** Automatically checks and installs **Python** & **gallery-dl** in one click if they aren't installed on your PC.
 - **Custom Save Location:** Choose any folder on your drive (`C:\`, `D:\`, etc.), and it will automatically organize images into character subfolders (`Hitori Gotoh`, `Ikuyo Kita`, `Nijika Ijichi`, `Ryo Yamada`).
+- More characters will be added soon.
+
+## 🖥️ Requirements
+- **An internet connection**
+- **Python. The app offer options to install it if you didnt have it yet but you can get them [here.](https://www.python.org/downloads/)**
+- **gallery-dl.** To install via app just click ```Install Python & gallery-dl``` or:
+```bash
+python -m pip install -U gallery-dl
+```
 
 ## 🚀 How to Use
 1. Download the repository as a ZIP (`Code` -> `Download ZIP`) and extract it, or download both `BTRImgDownloader.ps1` and `Run_BTRImgDownloader.bat` into the **same folder**.
