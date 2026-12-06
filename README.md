@@ -1,5 +1,7 @@
 # BTRImgDownloader 
 
+Honestly i didn't know and didn't find exact reason why i built this, lmao.
+
 A simple, lightweight Windows GUI tool built with PowerShell to bulk-download *Bocchi the Rock!* images directly from Pinterest using `gallery-dl`.
 
 ## ✨ Features
