@@ -126,7 +126,7 @@ $lnkTool = New-Object System.Windows.Forms.LinkLabel
 $lnkTool.Location = New-Object System.Drawing.Point(20, 405)
 $lnkTool.Size = New-Object System.Drawing.Size(440, 20)
 $lnkTool.Text = "About This Tool"
-$lnkTool.Add_LinkClicked({ Start-Process "#" })
+$lnkTool.Add_LinkClicked({ Start-Process "https://github.com/Ashyraffa32/BTRImgDownloader" })
 $form.Controls.Add($lnkTool)
 
 $lblDisclaimer = New-Object System.Windows.Forms.Label
