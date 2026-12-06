@@ -31,5 +31,6 @@ python -m pip install -U gallery-dl
 - **Personal Use Only:** All downloaded content belongs to its respective copyright holders and artists. Please use downloaded images strictly for personal, non-commercial purposes.
 
 ## 👤 Credits
+- Found a bug or the app suddenly not working? Tell me by opening an **issue!**
 - Created by **raffa3527** ([Website](https://ashyraffa32.github.io))
 - Powered by [gallery-dl](https://github.com/mikf/gallery-dl)
