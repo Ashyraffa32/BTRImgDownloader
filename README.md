@@ -7,6 +7,7 @@ A simple, lightweight Windows GUI tool built with PowerShell to bulk-download *B
 - **Beginner-Friendly GUI:** Clean and simple interface designed for anyone to use.
 - **Auto-Setup:** Automatically checks and installs **Python** & **gallery-dl** in one click if they aren't installed on your PC.
 - **Custom Save Location:** Choose any folder on your drive (`C:\`, `D:\`, etc.), and it will automatically organize images into character subfolders (`Hitori Gotoh`, `Ikuyo Kita`, `Nijika Ijichi`, `Ryo Yamada`).
+- More characters will be added soon.
 
 ## 🚀 How to Use
 1. Download the repository as a ZIP (`Code` -> `Download ZIP`) and extract it, or download both `BTRImgDownloader.ps1` and `Run_BTRImgDownloader.bat` into the **same folder**.
