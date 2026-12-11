@@ -3,7 +3,7 @@ Add-Type -AssemblyName System.Drawing
 
 $form = New-Object System.Windows.Forms.Form
 $form.Text = "BTRImgDownloader"
-$form.Size = New-Object System.Drawing.Size(515, 600)
+$form.Size = New-Object System.Drawing.Size(515, 700)
 $form.StartPosition = "CenterScreen"
 
 $lblStatus = New-Object System.Windows.Forms.Label
@@ -17,7 +17,7 @@ $btnInstall.Size = New-Object System.Drawing.Size(440, 35)
 $btnInstall.Text = "Install Python && gallery-dl"
 $form.Controls.Add($btnInstall)
 
-# --- TAMBAHAN PILIH FOLDER TUJUAN ---
+# --- Path Options --- #
 $lblPath = New-Object System.Windows.Forms.Label
 $lblPath.Location = New-Object System.Drawing.Point(20, 98)
 $lblPath.Size = New-Object System.Drawing.Size(440, 20)
@@ -81,6 +81,8 @@ $targets = [ordered]@{
     "Ikuyo Kita"    = "https://pinterest.com/search/pins/?q=ikuyo%20kita&rs=typed"
     "Nijika Ijichi" = "https://pinterest.com/search/pins/?q=nijika%20ijichi&rs=typed"
     "Ryo Yamada"    = "https://pinterest.com/search/pins/?q=ryo%20yamada&rs=typed"
+	"Kikuri Hiroi"  = "https://pinterest.com/search/pins/?q=kikuri%20hiroi&rs=typed"
+	"Seika Ijichi"  = "https://pinterest.com/search/pins/?q=seika%20ijichi&rs=typed"
 }
 
 $y = 165
@@ -109,28 +111,28 @@ foreach ($name in $targets.Keys) {
 
 # Credits
 $lblCredit = New-Object System.Windows.Forms.Label
-$lblCredit.Location = New-Object System.Drawing.Point(20, 355)
+$lblCredit.Location = New-Object System.Drawing.Point(20, 445)
 $lblCredit.Size = New-Object System.Drawing.Size(440, 20)
 $lblCredit.Text = "made by raffa3527 - (Press Ctrl+C to cancel the download process)"
 $lblCredit.ForeColor = [System.Drawing.Color]::Gray
 $form.Controls.Add($lblCredit)
 
 $lnkWeb = New-Object System.Windows.Forms.LinkLabel
-$lnkWeb.Location = New-Object System.Drawing.Point(20, 380)
+$lnkWeb.Location = New-Object System.Drawing.Point(20, 470)
 $lnkWeb.Size = New-Object System.Drawing.Size(440, 20)
 $lnkWeb.Text = "My Website"
 $lnkWeb.Add_LinkClicked({ Start-Process "https://ashyraffa32.github.io" })
 $form.Controls.Add($lnkWeb)
 
 $lnkTool = New-Object System.Windows.Forms.LinkLabel
-$lnkTool.Location = New-Object System.Drawing.Point(20, 405)
+$lnkTool.Location = New-Object System.Drawing.Point(20, 500)
 $lnkTool.Size = New-Object System.Drawing.Size(440, 20)
 $lnkTool.Text = "About This Tool"
 $lnkTool.Add_LinkClicked({ Start-Process "https://github.com/Ashyraffa32/BTRImgDownloader" })
 $form.Controls.Add($lnkTool)
 
 $lblDisclaimer = New-Object System.Windows.Forms.Label
-$lblDisclaimer.Location = New-Object System.Drawing.Point(20, 435)
+$lblDisclaimer.Location = New-Object System.Drawing.Point(20, 535)
 $lblDisclaimer.Size = New-Object System.Drawing.Size(440, 65)
 $lblDisclaimer.Text = "Disclaimer: Unofficial fan-made tool for personal use only. Bocchi the Rock! belongs to Aki Hamazi / Houbunsha / Aniplex. This tool only automates public Pinterest links and does not host any copyrighted images."
 $lblDisclaimer.ForeColor = [System.Drawing.Color]::DimGray
